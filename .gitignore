@@ -1,0 +1,26 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+liquidation_bot.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Temp files
+*.tmp
